@@ -116,7 +116,7 @@ export const FundraiserChart: React.FC<Fundraiserchart> = (props) => {
                       link={{
                         _type: "navitem",
                         _key: fundraiser.name,
-                        pagetype: "generic_page",
+                        pagetype: "fundraiser_page",
                         slug: fundraiser.pageSlug,
                       }}
                       newtab
